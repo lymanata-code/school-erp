@@ -34,6 +34,8 @@
       </div>
       {{-- end breadcrumb --}}
 
+      {{-- Render Livewire full-page slot OR traditional @section('content') --}}
+      {!! $slot ?? '' !!}
       @yield('content')
 
     </main>
